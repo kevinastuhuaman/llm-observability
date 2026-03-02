@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Langfuse-000000?style=for-the-badge&logoColor=white" alt="Langfuse">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge" alt="AWS">
 </p>
 
 Self-hosted Langfuse instance on AWS Lightsail providing full LLM observability: token usage, cost tracking, latency percentiles, error rates, and trace visualization. Fire-and-forget ingestion ensures zero impact on production latency. No Langfuse SDK dependency -- uses raw HTTP API.
