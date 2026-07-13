@@ -1,0 +1,29 @@
+# Operating Observable LLM Systems
+
+> A public architecture case study by Kevin Astuhuaman for LLM tracing, coverage, privacy, and resilient telemetry delivery.
+
+## Canonical resources
+- Repository: https://github.com/kevinastuhuaman/llm-observability
+- Portfolio: https://portfolio.kevinastuhuaman.com
+- AI product stack: https://kevinastuhuaman.github.io/ai-product-builder-stack/
+- Evaluation control room: https://kevinastuhuaman.github.io/evals-control-room/
+
+## Product context
+Trackly uses self-hosted Langfuse for active LLM tracing, usage, and evaluation telemetry across model routes.
+
+## Observability contract
+- Product outcome and consequential boundary
+- Stable trace and request correlation
+- Observable tool and system spans
+- Provider, model, usage, cost, latency, and route
+- Prompt, rubric, route, feature, and code versions
+- Evaluation and adjudication references
+- Telemetry delivery, retry, drop, sampling, and redaction state
+
+## Important interpretation
+Non-blocking telemetry protects the request path but does not guarantee delivery or create zero overhead. Missing or rejected traces must be measurable through an independent health signal.
+
+Trackly's primary application and database moved to Azure on June 30, 2026. A July 1 cutover audit documented self-hosted Langfuse on AWS Lightsail as an active mixed-cloud exception. This does not imply that legacy AWS application or database infrastructure remains the production source of truth.
+
+## Public boundary
+No traces, prompts, model outputs, user or applicant data, credentials, internal endpoints, cloud identifiers, retention settings, private topology, or proprietary Trackly implementation are included.

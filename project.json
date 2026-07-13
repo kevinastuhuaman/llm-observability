@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Operating Observable LLM Systems",
+  "author": "Kevin Astuhuaman",
+  "status": "Active-system architecture case study",
+  "repository": "https://github.com/kevinastuhuaman/llm-observability",
+  "portfolio": "https://portfolio.kevinastuhuaman.com",
+  "platform": "Self-hosted Langfuse",
+  "capabilities": [
+    "Product and trace correlation",
+    "Observable tool and system spans",
+    "Model route, usage, cost, and latency attribution",
+    "Version context for prompts, rubrics, routes, and deployments",
+    "Evaluation references",
+    "Telemetry delivery and coverage measurement",
+    "Privacy, redaction, retention, and access boundaries"
+  ],
+  "infrastructureContext": "Trackly's primary application and database moved to Azure on 2026-06-30. The 2026-07-01 cutover audit documented self-hosted Langfuse on AWS Lightsail as an active mixed-cloud exception.",
+  "interpretation": "Non-blocking telemetry does not guarantee delivery or create zero overhead; trace coverage and delivery failure must be measurable.",
+  "publicBoundary": "No traces, prompts, model outputs, user or applicant data, credentials, internal endpoints, cloud identifiers, retention settings, private topology, or proprietary Trackly implementation are included."
+}
